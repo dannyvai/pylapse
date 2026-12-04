@@ -2,7 +2,7 @@
   Need to see what alternative there are and use one of them
 
 + Need to add some kind of parameter parser so some of the options will be 
-  constant untill said otherwise
+  constant until said otherwise
 
 - Need to check against the v4l2-util what is the supported 
   resolutions and more
